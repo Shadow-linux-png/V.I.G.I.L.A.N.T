@@ -1,0 +1,170 @@
+[
+  {
+    "timestamp": "2026-04-11T09:37:11.454869",
+    "confidence": 0.88,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093711_conf_0.88.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:37:14.484344",
+    "confidence": 0.911,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093714_conf_0.91.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:37:17.649249",
+    "confidence": 0.918,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093717_conf_0.92.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:37:20.784550",
+    "confidence": 0.926,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093720_conf_0.93.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:37:23.835995",
+    "confidence": 0.908,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093723_conf_0.91.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:37:27.005017",
+    "confidence": 0.902,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093726_conf_0.90.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:37:30.199721",
+    "confidence": 0.905,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093730_conf_0.90.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:37:33.224915",
+    "confidence": 0.87,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093733_conf_0.87.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:37:36.413474",
+    "confidence": 0.916,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093736_conf_0.92.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:37:39.411636",
+    "confidence": 0.906,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093739_conf_0.91.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:37:42.477629",
+    "confidence": 0.909,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093742_conf_0.91.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:37:45.493857",
+    "confidence": 0.891,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093745_conf_0.89.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:37:48.544607",
+    "confidence": 0.872,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093748_conf_0.87.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:37:51.671566",
+    "confidence": 0.894,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093751_conf_0.89.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:37:54.723280",
+    "confidence": 0.887,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093754_conf_0.89.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:37:57.870345",
+    "confidence": 0.768,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093757_conf_0.77.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:38:01.057786",
+    "confidence": 0.782,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093801_conf_0.78.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:38:04.247525",
+    "confidence": 0.838,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093804_conf_0.84.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:38:07.486431",
+    "confidence": 0.902,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093807_conf_0.90.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:38:10.491139",
+    "confidence": 0.894,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093810_conf_0.89.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:38:13.671721",
+    "confidence": 0.776,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093813_conf_0.78.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:38:16.951112",
+    "confidence": 0.91,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093816_conf_0.91.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:38:20.065993",
+    "confidence": 0.909,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093820_conf_0.91.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:38:23.225156",
+    "confidence": 0.908,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093823_conf_0.91.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:38:26.359022",
+    "confidence": 0.926,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_093826_conf_0.93.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:53:02.502134",
+    "confidence": 0.893,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_095302_conf_0.89.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:53:05.547014",
+    "confidence": 0.91,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_095305_conf_0.91.jpg"
+  },
+  {
+    "timestamp": "2026-04-11T09:53:08.733211",
+    "confidence": 0.915,
+    "alert_type": "Intrusion Detected - HIGH Severity",
+    "snapshot_path": "snapshots/intrusion_20260411_095308_conf_0.91.jpg"
+  }
+]

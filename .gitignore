@@ -1,0 +1,35 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+
+# Runtime data
+data/
+evidence/
+snapshots/
+logs/
+
+# ML artifacts
+*.pt
+*.pth
+*.onnx
+*.cache
+runs/
+ml/models/
+ml/datasets/
+ml/outputs/
+
+# Large datasets
+annotations/
+val2017/
+train2017/
+*.jpg
+*.jpeg
+*.png
+!vigilant/frontend/static/**
+
+# IDE / OS
+.idea/
+.vscode/
+Thumbs.db

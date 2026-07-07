@@ -1,0 +1,30 @@
+2026-04-11 09:36:49,740 - INFO - Camera setup complete
+2026-04-11 09:36:49,742 - INFO - Intrusion Detection System initialized
+2026-04-11 09:36:49,744 - INFO - Starting intrusion detection...
+2026-04-11 09:37:11,458 - INFO - Alert logged: HIGH severity, confidence: 0.880
+2026-04-11 09:37:14,487 - INFO - Alert logged: HIGH severity, confidence: 0.911
+2026-04-11 09:37:17,653 - INFO - Alert logged: HIGH severity, confidence: 0.918
+2026-04-11 09:37:20,787 - INFO - Alert logged: HIGH severity, confidence: 0.926
+2026-04-11 09:37:23,838 - INFO - Alert logged: HIGH severity, confidence: 0.908
+2026-04-11 09:37:27,009 - INFO - Alert logged: HIGH severity, confidence: 0.902
+2026-04-11 09:37:30,203 - INFO - Alert logged: HIGH severity, confidence: 0.905
+2026-04-11 09:37:33,229 - INFO - Alert logged: HIGH severity, confidence: 0.870
+2026-04-11 09:37:36,417 - INFO - Alert logged: HIGH severity, confidence: 0.916
+2026-04-11 09:37:39,414 - INFO - Alert logged: HIGH severity, confidence: 0.906
+2026-04-11 09:37:42,483 - INFO - Alert logged: HIGH severity, confidence: 0.909
+2026-04-11 09:37:45,497 - INFO - Alert logged: HIGH severity, confidence: 0.891
+2026-04-11 09:37:48,548 - INFO - Alert logged: HIGH severity, confidence: 0.872
+2026-04-11 09:37:51,675 - INFO - Alert logged: HIGH severity, confidence: 0.894
+2026-04-11 09:37:54,727 - INFO - Alert logged: HIGH severity, confidence: 0.887
+2026-04-11 09:37:57,874 - INFO - Alert logged: HIGH severity, confidence: 0.768
+2026-04-11 09:38:01,062 - INFO - Alert logged: HIGH severity, confidence: 0.782
+2026-04-11 09:38:04,252 - INFO - Alert logged: HIGH severity, confidence: 0.838
+2026-04-11 09:38:07,491 - INFO - Alert logged: HIGH severity, confidence: 0.902
+2026-04-11 09:38:10,499 - INFO - Alert logged: HIGH severity, confidence: 0.894
+2026-04-11 09:38:13,676 - INFO - Alert logged: HIGH severity, confidence: 0.776
+2026-04-11 09:38:16,956 - INFO - Alert logged: HIGH severity, confidence: 0.910
+2026-04-11 09:38:20,070 - INFO - Alert logged: HIGH severity, confidence: 0.909
+2026-04-11 09:38:23,230 - INFO - Alert logged: HIGH severity, confidence: 0.908
+2026-04-11 09:38:26,363 - INFO - Alert logged: HIGH severity, confidence: 0.926
+2026-04-11 09:38:29,413 - INFO - Detection stopped by user
+2026-04-11 09:38:29,958 - INFO - Resources cleaned up

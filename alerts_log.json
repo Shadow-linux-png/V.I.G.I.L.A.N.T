@@ -1,0 +1,162 @@
+[
+  {
+    "camera_id": "CAM-01",
+    "zone": "Test_Lab",
+    "people": 1,
+    "confidence": 0.8121680021286011,
+    "timestamp": "20251130_131844",
+    "snapshot_path": "evidence\\snapshot_20251130_131844.jpg",
+    "id": 1,
+    "snapshot_url": "/evidence/snapshot_20251130_131844.jpg"
+  },
+  {
+    "camera_id": "CAM-01",
+    "zone": "Test_Lab",
+    "people": 1,
+    "confidence": 0.7054237723350525,
+    "timestamp": "20251130_131851",
+    "snapshot_path": "evidence\\snapshot_20251130_131851.jpg",
+    "id": 2,
+    "snapshot_url": "/evidence/snapshot_20251130_131851.jpg"
+  },
+  {
+    "camera_id": "CAM-01",
+    "zone": "Test_Lab",
+    "people": 1,
+    "confidence": 0.896507203578949,
+    "timestamp": "20251130_131856",
+    "snapshot_path": "evidence\\snapshot_20251130_131856.jpg",
+    "id": 3,
+    "snapshot_url": "/evidence/snapshot_20251130_131856.jpg"
+  },
+  {
+    "camera_id": "CAM-01",
+    "zone": "Lab-Test-Area",
+    "people": 1,
+    "confidence": 0.6535142064094543,
+    "timestamp": "2025-11-30 13-59-16",
+    "snapshot_path": "C:\\Users\\ASUS\\AppData\\Local\\Programs\\Python\\Python312\\Final_Year_Project\\evidence\\intrusion_2025-11-30_13-59-16.jpg",
+    "id": 4,
+    "snapshot_url": "/evidence/intrusion_2025-11-30_13-59-16.jpg"
+  },
+  {
+    "camera_id": "CAM-01",
+    "zone": "Lab-Test-Area",
+    "people": 1,
+    "confidence": 0.6472659707069397,
+    "timestamp": "2025-11-30 13-59-20",
+    "snapshot_path": "C:\\Users\\ASUS\\AppData\\Local\\Programs\\Python\\Python312\\Final_Year_Project\\evidence\\intrusion_2025-11-30_13-59-20.jpg",
+    "id": 5,
+    "snapshot_url": "/evidence/intrusion_2025-11-30_13-59-20.jpg"
+  },
+  {
+    "camera_id": "CAM-01",
+    "zone": "Lab-Test-Area",
+    "people": 1,
+    "confidence": 0.6390264630317688,
+    "timestamp": "2025-11-30 13-59-24",
+    "snapshot_path": "C:\\Users\\ASUS\\AppData\\Local\\Programs\\Python\\Python312\\Final_Year_Project\\evidence\\intrusion_2025-11-30_13-59-24.jpg",
+    "id": 6,
+    "snapshot_url": "/evidence/intrusion_2025-11-30_13-59-24.jpg"
+  },
+  {
+    "camera_id": "CAM-01",
+    "zone": "Lab-Test-Area",
+    "people": 1,
+    "confidence": 0.6981273889541626,
+    "timestamp": "2025-11-30 13-59-28",
+    "snapshot_path": "C:\\Users\\ASUS\\AppData\\Local\\Programs\\Python\\Python312\\Final_Year_Project\\evidence\\intrusion_2025-11-30_13-59-28.jpg",
+    "id": 7,
+    "snapshot_url": "/evidence/intrusion_2025-11-30_13-59-28.jpg"
+  },
+  {
+    "camera_id": "CAM-01",
+    "zone": "Test_Lab",
+    "people": 1,
+    "confidence": 0.6996868252754211,
+    "timestamp": "20251130_145839",
+    "snapshot_path": "C:\\Users\\ASUS\\AppData\\Local\\Programs\\Python\\Python312\\Final_Year_Project\\evidence\\intrusion_2025-11-30_14-58-39.jpg",
+    "id": 8,
+    "snapshot_url": "/evidence/intrusion_2025-11-30_14-58-39.jpg"
+  },
+  {
+    "camera_id": "CAM-01",
+    "zone": "Test_Lab",
+    "people": 1,
+    "confidence": 0.6475446820259094,
+    "timestamp": "20251130_145849",
+    "snapshot_path": "C:\\Users\\ASUS\\AppData\\Local\\Programs\\Python\\Python312\\Final_Year_Project\\evidence\\intrusion_2025-11-30_14-58-49.jpg",
+    "id": 9,
+    "snapshot_url": "/evidence/intrusion_2025-11-30_14-58-49.jpg"
+  },
+  {
+    "camera_id": "CAM-01",
+    "zone": "Test_Lab",
+    "people": 1,
+    "confidence": 0.6527004241943359,
+    "timestamp": "20251130_153211",
+    "snapshot_path": "C:\\Users\\ASUS\\AppData\\Local\\Programs\\Python\\Python312\\Final_Year_Project\\evidence\\intrusion_2025-11-30_15-32-11.jpg",
+    "id": 10,
+    "snapshot_url": "/evidence/intrusion_2025-11-30_15-32-11.jpg"
+  },
+  {
+    "camera_id": "CAM-01",
+    "zone": "Test_Lab",
+    "people": 1,
+    "confidence": 0.8729215264320374,
+    "timestamp": "20251130_154142",
+    "snapshot_path": "C:\\Users\\ASUS\\AppData\\Local\\Programs\\Python\\Python312\\Final_Year_Project\\evidence\\intrusion_2025-11-30_15-41-42.jpg",
+    "id": 11,
+    "snapshot_url": "/evidence/intrusion_2025-11-30_15-41-42.jpg"
+  },
+  {
+    "camera_id": "CAM-01",
+    "zone": "Test_Lab",
+    "people": 1,
+    "confidence": 0.8543142080307007,
+    "timestamp": "20251130_154225",
+    "snapshot_path": "C:\\Users\\ASUS\\AppData\\Local\\Programs\\Python\\Python312\\Final_Year_Project\\evidence\\intrusion_2025-11-30_15-42-25.jpg",
+    "id": 12,
+    "snapshot_url": "/evidence/intrusion_2025-11-30_15-42-25.jpg"
+  },
+  {
+    "camera_id": "CAM-01",
+    "zone": "Test_Lab",
+    "people": 1,
+    "confidence": 0.7896645665168762,
+    "timestamp": "20251130_195000",
+    "snapshot_path": "C:\\Users\\ASUS\\AppData\\Local\\Programs\\Python\\Python312\\Final_Year_Project\\evidence\\intrusion_2025-11-30_19-50-00.jpg",
+    "id": 13,
+    "snapshot_url": "/evidence/intrusion_2025-11-30_19-50-00.jpg"
+  },
+  {
+    "camera_id": "CAM-01",
+    "zone": "Test_Lab",
+    "people": 1,
+    "confidence": 0.8992092609405518,
+    "timestamp": "20251201_194752",
+    "snapshot_path": "C:\\Users\\ASUS\\AppData\\Local\\Programs\\Python\\Python312\\Final_Year_Project\\evidence\\intrusion_2025-12-01_19-47-52.jpg",
+    "id": 14,
+    "snapshot_url": "/evidence/intrusion_2025-12-01_19-47-52.jpg"
+  },
+  {
+    "camera_id": "CAM-01",
+    "zone": "Test_Lab",
+    "people": 1,
+    "confidence": 0.6473760604858398,
+    "timestamp": "20251201_215100",
+    "snapshot_path": "C:\\Users\\ASUS\\AppData\\Local\\Programs\\Python\\Python312\\Final_Year_Project\\evidence\\intrusion_2025-12-01_21-51-00.jpg",
+    "id": 15,
+    "snapshot_url": "/evidence/intrusion_2025-12-01_21-51-00.jpg"
+  },
+  {
+    "camera_id": "CAM-01",
+    "zone": "Test_Lab",
+    "people": 2,
+    "confidence": 0.9276915192604065,
+    "timestamp": "20251203_103307",
+    "snapshot_path": "C:\\Users\\ASUS\\AppData\\Local\\Programs\\Python\\Python312\\Final_Year_Project\\evidence\\intrusion_2025-12-03_10-33-07.jpg",
+    "id": 16,
+    "snapshot_url": "/evidence/intrusion_2025-12-03_10-33-07.jpg"
+  }
+]

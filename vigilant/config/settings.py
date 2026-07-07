@@ -1,0 +1,36 @@
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+
+DATA_DIR = PROJECT_ROOT / "data"
+LOGS_DIR = DATA_DIR / "logs"
+SNAPSHOTS_DIR = DATA_DIR / "snapshots"
+ALERTS_FILE = LOGS_DIR / "alerts.json"
+SYSTEM_LOG_FILE = LOGS_DIR / "system.log"
+
+FRONTEND_DIR = PROJECT_ROOT / "vigilant" / "frontend"
+STATIC_DIR = FRONTEND_DIR / "static"
+TEMPLATES_DIR = FRONTEND_DIR / "templates"
+
+YOLO_MODEL = "yolov8n.pt"
+PERSON_CLASS_ID = 0
+
+CONFIDENCE_THRESHOLD = 0.5
+HIGH_SEVERITY_THRESHOLD = 0.7
+ALERT_COOLDOWN_SECONDS = 3
+TARGET_FPS = 10
+
+CAMERA_INDEX = 0
+FRAME_WIDTH = 640
+FRAME_HEIGHT = 480
+
+APP_TITLE = "VIGILANT AI"
+APP_VERSION = "2.0.0"
+APP_DESCRIPTION = "AI-Based Intrusion Detection System"
+
+HOST = "0.0.0.0"
+PORT = 8000
+RELOAD = False
+
+CAMERA_ID = "CAM-01"
+ZONE_NAME = "Secure Zone"

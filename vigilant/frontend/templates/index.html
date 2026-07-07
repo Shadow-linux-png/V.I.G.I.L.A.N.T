@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VIGILANT AI — Intrusion Detection</title>
+  <link rel="stylesheet" href="/static/css/dashboard.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-icon">V</div>
+        <div>
+          <h1>VIGILANT AI</h1>
+          <p>AI-Based Intrusion Detection System</p>
+        </div>
+      </div>
+      <div class="header-meta">
+        <span id="connection-badge" class="badge badge-offline">Disconnected</span>
+        <span id="system-version" class="muted">v2.0.0</span>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel video-panel">
+        <div class="panel-header">
+          <h2>Live Feed</h2>
+          <span id="fps-label" class="chip">FPS: --</span>
+        </div>
+        <div class="video-wrap">
+          <img id="live-frame" alt="Live camera feed" />
+          <div id="video-placeholder" class="video-placeholder">
+            <p>Camera feed will appear when detection starts</p>
+          </div>
+        </div>
+        <div id="status-banner" class="status-banner status-idle">System idle — press Start Monitoring</div>
+        <div class="controls">
+          <button id="start-btn" class="btn btn-primary">Start Monitoring</button>
+          <button id="stop-btn" class="btn btn-secondary" disabled>Stop Monitoring</button>
+        </div>
+      </section>
+
+      <aside class="sidebar">
+        <section class="panel stats-panel">
+          <div class="panel-header"><h2>Overview</h2></div>
+          <div class="stats-grid">
+            <article class="stat-card">
+              <span class="stat-label">Total Alerts</span>
+              <strong id="stat-total">0</strong>
+            </article>
+            <article class="stat-card">
+              <span class="stat-label">High Severity</span>
+              <strong id="stat-high" class="text-danger">0</strong>
+            </article>
+            <article class="stat-card">
+              <span class="stat-label">Medium Severity</span>
+              <strong id="stat-medium" class="text-warning">0</strong>
+            </article>
+            <article class="stat-card">
+              <span class="stat-label">Confidence</span>
+              <strong id="stat-confidence">0.00</strong>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel alerts-panel">
+          <div class="panel-header">
+            <h2>Recent Alerts</h2>
+            <button id="refresh-alerts" class="btn btn-ghost">Refresh</button>
+          </div>
+          <ul id="alerts-list" class="alerts-list">
+            <li class="empty-state">No alerts recorded yet</li>
+          </ul>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <script src="/static/js/dashboard.js" type="module"></script>
+</body>
+</html>
